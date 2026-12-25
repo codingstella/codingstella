@@ -2,12 +2,18 @@
 
 <br />
 
-**I am a self-taught Full-stack web/mobile developer.**
-<br/><br/>I enjoy taking up complex problems and turning them into simple and beautiful interface designs. 
-<br/><br/>I also love the logic and structure of coding and always strive to write elegant and efficient code, whether it be HTML, CSS, or JavaScript.
+# Coding Stella
+
+**Self-taught developer and owner of [Lightswind UI](https://lightswind.com).**<br/>
+I build animated interfaces for the web and share the source code.
+
+[Lightswind](https://lightswind.com) · [Instagram](https://www.instagram.com/coding.stella/) · [YouTube](https://www.youtube.com/@codingstella) · [X](https://x.com/codingstellaa) · [CodePen](https://codepen.io/codingstella) · [codingstella.com](https://codingstella.com)
+
+</div>
+
+<br/>
 <!-- <br />**I have 5+ Years of experience in full-stack web-dev.**-->
 
-<!-- <img src="https://github-readme-stats.vercel.app/api/?username=hicodersofficial&show_icons=true" alt="git stats"> -->
 <br />
 
 ## Fun Fact 🎈:
